@@ -1,0 +1,30 @@
+# VEVORA Studio
+
+> VEVORA Studio is a creative studio from Poland that designs brand identities, builds websites and edits videos, so a brand looks consistent everywhere. It works with clients in Poland and abroad, in Polish and English.
+
+VEVORA Studio (vevorastudio.pl) offers three services under one visual style:
+
+- **VEVORA Graphics**: logos and full visual identity, brand guidelines, social media graphics and ads, posters, banners and thumbnails, Discord and stream branding (channel banners, animated emotes).
+- **VEVORA Web**: landing pages, company and portfolio websites, redesigns of existing sites, forms and integrations, updates and maintenance.
+- **VEVORA Motion**: video editing for YouTube, Reels and TikTok, logo animations and intros, motion graphics, video ads, animated banners and emotes.
+
+How ordering works: the client opens a private ticket on the VEVORA Discord server (or sends a brief by email), gets a written quote with scope, price, deadline and number of revisions, and nothing starts until the quote is accepted. Final files are delivered in the agreed formats (PNG, SVG, PDF, a live website, or MP4).
+
+Pricing: every project gets an individual quote. Starting prices are posted in the pricing channel on the VEVORA Discord server.
+
+Polski: VEVORA Studio to studio kreatywne z Polski. Projektuje logo i identyfikację wizualną, grafiki do social mediów, strony internetowe i landing page, montuje wideo na YouTube, Reels i TikToka oraz animuje logo. Pracuje po polsku i po angielsku.
+
+## Main pages
+
+- [VEVORA Studio (English)](https://vevorastudio.pl/): services, process, work, pricing, affiliate program, FAQ, contact
+- [VEVORA Studio (Polski)](https://vevorastudio.pl/pl/): ta sama strona po polsku
+
+## Portfolio and contact
+
+- [Behance portfolio](https://www.behance.net/vevora): case studies of brand identity, motion and web projects
+- [Discord server](https://discord.gg/CNPGEgshav): orders, quotes and support through private tickets
+- Email: hello@vevorastudio.pl
+
+## Optional
+
+- [Privacy policy](https://vevorastudio.pl/privacy.html)
